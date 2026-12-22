@@ -86,7 +86,7 @@ function LogoTile({
       onPointerDown={(e) => {
         if (e.pointerType !== "mouse") onMouseHoverChange(false);
       }}
-      className={`relative mx-2 flex h-[76px] w-[228px] shrink-0 items-center justify-center overflow-hidden rounded-[12px] p-0 transition-all duration-300 md:mx-2.5 md:h-[84px] md:w-[252px] ${
+      className={`relative mx-2 flex h-[92px] w-[276px] shrink-0 items-center justify-center overflow-hidden rounded-[14px] p-0 transition-all duration-300 md:mx-2.5 md:h-[108px] md:w-[324px] ${
         isHovered ? "bg-[#E9E2D9]" : "bg-[#E9E2D9]/35"
       }`}
     >
@@ -97,8 +97,10 @@ function LogoTile({
         height={logo.height}
         loading="lazy"
         decoding="async"
-        className={`h-full w-full object-cover mix-blend-multiply transition-all duration-300 ${
-          isHovered ? "scale-[1.04] opacity-100" : "opacity-85"
+        className={`h-full w-full translate-y-[10%] object-cover mix-blend-multiply transition-all duration-300 ${
+          isHovered
+            ? "scale-[1.24] opacity-100"
+            : "scale-[1.18] opacity-95"
         }`}
       />
     </div>
