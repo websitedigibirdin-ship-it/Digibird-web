@@ -91,16 +91,14 @@ function LogoTile({
       }`}
     >
       <img
-        src={`${mediaUrl(logo.src)}?v=2`}
+        src={`${mediaUrl(logo.src)}?v=3`}
         alt={logo.name}
         width={logo.width}
         height={logo.height}
         loading="lazy"
         decoding="async"
-        className={`h-full w-full translate-y-[10%] object-cover mix-blend-multiply transition-all duration-300 ${
-          isHovered
-            ? "scale-[1.24] opacity-100"
-            : "scale-[1.18] opacity-95"
+        className={`h-full w-full object-cover mix-blend-multiply transition-all duration-300 ${
+          isHovered ? "scale-[1.04] opacity-100" : "opacity-95"
         }`}
       />
     </div>
